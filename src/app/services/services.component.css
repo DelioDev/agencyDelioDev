@@ -1,0 +1,25 @@
+.services-section {
+    padding: 50px;
+    background-color: #ffffff;
+  }
+  
+  .services-list {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+  
+  .service-item {
+    width: 30%;
+    padding: 20px;
+    background-color: #f1f1f1;
+    margin-bottom: 20px;
+    border-radius: 5px;
+  }
+  
+  @media screen and (max-width: 768px) {
+    .service-item {
+      width: 100%;
+    }
+  }
+  

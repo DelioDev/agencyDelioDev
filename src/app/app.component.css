@@ -1,0 +1,11 @@
+h1{
+    color: yellow;
+    font-family: cursive;
+   
+}
+li{
+    display: inline-table;
+    padding: 20px;
+    color: violet;
+    margin: 20px;
+}

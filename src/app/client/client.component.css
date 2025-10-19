@@ -1,0 +1,22 @@
+.clients-section {
+    padding: 50px;
+    background-color: #f9f9f9;
+  }
+  
+  .clients-logos {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+  
+  .clients-logos img {
+    max-width: 100px;
+  }
+  
+  @media screen and (max-width: 768px) {
+    .clients-logos {
+      justify-content: space-around;
+    }
+  }
+  
